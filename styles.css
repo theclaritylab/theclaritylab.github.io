@@ -23,6 +23,11 @@
   --green-tint: #f2faf5;
   --green-border: rgba(33, 135, 79, 0.24);
 
+  --gold: #b88414;
+  --gold-bright: #d49b1f;
+  --gold-tint: #fdf9ee;
+  --gold-border: rgba(184, 132, 20, 0.28);
+
   --radius-sm: 10px;
   --radius-md: 18px;
   --radius-lg: 26px;
@@ -221,6 +226,10 @@ a {
   color: var(--green);
 }
 
+.eyebrow-gold {
+  color: var(--gold);
+}
+
 .dot {
   width: 8px;
   height: 8px;
@@ -338,6 +347,15 @@ p {
   background: #1a7040;
 }
 
+.btn-gold {
+  background: var(--gold);
+  color: var(--white);
+}
+
+.btn-gold:hover {
+  background: #9a6e0f;
+}
+
 .btn-outline {
   background: var(--white);
   color: var(--navy);
@@ -394,6 +412,12 @@ p {
   background: var(--green-tint);
   border-top: 1px solid var(--green-border);
   border-bottom: 1px solid var(--green-border);
+}
+
+.section-gold-tint {
+  background: var(--gold-tint);
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
 }
 
 /* Hero */
@@ -453,6 +477,10 @@ p {
   border-top: 5px solid var(--green);
 }
 
+.lane-card.is-finance {
+  border-top: 5px solid var(--gold);
+}
+
 .lane-card-header {
   display: flex;
   align-items: center;
@@ -482,6 +510,10 @@ p {
   color: var(--green);
 }
 
+.lane-card.is-finance .lane-tag {
+  color: var(--gold);
+}
+
 .lane-topics {
   display: flex;
   flex-wrap: wrap;
@@ -508,6 +540,11 @@ p {
 .lane-card.is-health .lane-topics li {
   background: var(--green-tint);
   color: #145c34;
+}
+
+.lane-card.is-finance .lane-topics li {
+  background: var(--gold-tint);
+  color: #7c580a;
 }
 
 .lane-card-actions {
@@ -555,6 +592,15 @@ p {
 
 .callout-health strong {
   color: #145c34;
+}
+
+.callout-finance {
+  background: var(--gold-tint);
+  border-color: var(--gold-border);
+}
+
+.callout-finance strong {
+  color: #7c580a;
 }
 
 .callout-placeholder {
@@ -865,7 +911,7 @@ fieldset.lane-fieldset {
   }
 
   .lane-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 24px;
   }
 
@@ -875,7 +921,7 @@ fieldset.lane-fieldset {
   }
 
   .radio-group {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .product-meta-grid {
