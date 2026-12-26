@@ -4,13 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Digital Guides &amp; Waitlist | Clarity Lab</title>
-  <meta name="description" content="Preview upcoming Clarity Lab digital guides and courses. Join the waitlist to be notified when the first release launches.">
+  <meta name="description" content="Explore upcoming Clarity Lab digital guides and self-paced resources across Relationships, Health, and Finance. Join the waitlist for early access.">
+  <link rel="canonical" href="https://theclaritylab.github.io/product/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clarity Lab">
+  <meta property="og:url" content="https://theclaritylab.github.io/product/">
   <meta property="og:title" content="Digital Guides &amp; Waitlist | Clarity Lab">
-  <meta property="og:description" content="Upcoming digital guides and courses from Clarity Lab. Join the waitlist for early access.">
-  <meta property="og:image" content="../clarity-logo.png">
+  <meta property="og:description" content="Upcoming digital guides and self-paced courses from Clarity Lab across Relationships, Health, and Finance.">
+  <meta property="og:image" content="https://theclaritylab.github.io/clarity-logo.png">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/png" href="../clarity-logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,7 +26,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Clarity Lab home">
-        <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        <picture>
+          <source srcset="../clarity-logo.webp" type="image/webp">
+          <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        </picture>
         <span>CLARITY <em>LAB</em></span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">☰</button>
@@ -40,55 +47,85 @@
   <main id="main-content">
     <section class="hero">
       <div class="container container-narrow">
-        <span class="placeholder-badge">Not Yet Launched · Waitlist Open</span>
-        <h1>[PLACEHOLDER: Product Name]</h1>
-        <p class="lede">[PLACEHOLDER: Clear, grounded one-sentence promise explaining who this digital guide or course is for and what it helps them understand.]</p>
+        <span class="status-badge"><span class="dot" aria-hidden="true"></span> In Development · Early Access Open</span>
+        <h1>Practical guides built for real life, not <em>loud advice.</em></h1>
+        <p class="lede">We are preparing our first wave of digital guides and self-paced resources across Relationships, Health, and Finance—written in plain, grounded language you can return to whenever life feels heavy or unclear.</p>
         <div class="btn-group">
-          <a class="btn btn-primary" href="#product-waitlist">Join the Waitlist</a>
-          <button class="btn btn-outline" type="button" data-checkout-btn data-product-name="PLACEHOLDER_PRODUCT_NAME">Checkout Placeholder (Not Live Yet)</button>
-        </div>
-
-        <div class="callout callout-placeholder" data-checkout-notice hidden tabindex="-1" role="status" aria-live="polite">
-          <strong>Checkout Placeholder Only:</strong> This product has not launched yet and no real payment account is connected. When ready, this button will link to your live Bachs checkout URL (<code>https://YOUR_BACHS_CHECKOUT_LINK.example</code>).
-          <div style="margin-top: 10px;">
-            <a href="../payment-success/">Preview the Payment Success page →</a>
-          </div>
+          <a class="btn btn-primary" href="#product-waitlist">Join the Early Access Waitlist</a>
+          <a class="btn btn-outline" href="#upcoming-guides">See What We Are Building</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-surface" aria-labelledby="product-details-heading">
-      <div class="container container-narrow">
-        <div class="product-panel">
-          <span class="placeholder-badge">Product Details Placeholder</span>
-          <h2 id="product-details-heading">What is being prepared</h2>
-          <p>Every item below is a clearly labeled placeholder until the final product name, contents, price, and launch date are confirmed.</p>
+    <section class="section section-surface" id="upcoming-guides" aria-labelledby="product-details-heading">
+      <div class="container">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Upcoming Releases</p>
+        <h2 id="product-details-heading">Three lanes, built with care.</h2>
+        <p class="lede">Each release is designed to be concise, honest, and immediately useful—delivered directly by email when ready.</p>
 
-          <div class="product-meta-grid">
-            <div class="meta-box">
-              <div class="meta-label">Price</div>
-              <div class="meta-value">[PLACEHOLDER: Price]</div>
+        <div class="lane-grid">
+          <article class="lane-card is-relationship">
+            <div class="lane-card-header">
+              <picture>
+                <source srcset="../relationship-logo.webp" type="image/webp">
+                <img class="lane-logo" src="../relationship-logo.png" alt="Relationship Clarity Lab logo" width="68" height="68" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <p class="lane-tag">Relationship Guides</p>
+                <h3>Clearer Communication &amp; Boundaries</h3>
+              </div>
             </div>
-            <div class="meta-box">
-              <div class="meta-label">Launch Date</div>
-              <div class="meta-value">[PLACEHOLDER: Launch Date]</div>
-            </div>
-            <div class="meta-box">
-              <div class="meta-label">Delivery</div>
-              <div class="meta-value">By email after confirmation</div>
-            </div>
-          </div>
+            <p>Structured reflection guides and conversation frameworks for naming what hurts, navigating distance, and building steady, respectful connection.</p>
+            <ul class="check-list">
+              <li>Grounded scripts for difficult conversations</li>
+              <li>Holding boundaries without guilt or hostility</li>
+              <li>Recognizing consistent care vs. mixed signals</li>
+            </ul>
+          </article>
 
-          <h3>[PLACEHOLDER: Inside the Guide / Course]</h3>
-          <ul class="check-list">
-            <li>[PLACEHOLDER: Module or Chapter 1 — core concept and practical takeaway]</li>
-            <li>[PLACEHOLDER: Module or Chapter 2 — real-life examples and reflection prompts]</li>
-            <li>[PLACEHOLDER: Module or Chapter 3 — clear next steps you can apply at your own pace]</li>
-            <li>[PLACEHOLDER: Format details — e.g., PDF guide, workbook, or video lessons]</li>
-          </ul>
+          <article class="lane-card is-health">
+            <div class="lane-card-header">
+              <picture>
+                <source srcset="../health-logo.webp" type="image/webp">
+                <img class="lane-logo" src="../health-logo.png" alt="Health Clarity Lab logo" width="68" height="68" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <p class="lane-tag">Health Guides</p>
+                <h3>Sustainable Sleep &amp; Daily Energy</h3>
+              </div>
+            </div>
+            <p>Evidence-informed wellness guides that translate research on sleep, rhythm, nutrition foundations, and recovery into simple daily routines.</p>
+            <ul class="check-list">
+              <li>Evening wind-down and sleep quality checklists</li>
+              <li>Steadier daytime energy without extreme rules</li>
+              <li>Practical habit trackers built for busy weeks</li>
+            </ul>
+          </article>
 
-          <div class="callout callout-health">
-            <strong>Delivery &amp; Educational Note:</strong> Once launched, digital access or download links will be sent by email after payment is confirmed. Any Health Clarity Lab material is strictly for education, not medical advice.
+          <article class="lane-card is-finance">
+            <div class="lane-card-header">
+              <picture>
+                <source srcset="../finance-logo.webp" type="image/webp">
+                <img class="lane-logo" src="../finance-logo.png" alt="Finance Clarity Lab logo" width="68" height="68" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <p class="lane-tag">Finance Guides</p>
+                <h3>Calm Budgeting &amp; Money Clarity</h3>
+              </div>
+            </div>
+            <p>Approachable worksheets and frameworks to understand where your money goes, build a realistic safety buffer, and make calmer money choices.</p>
+            <ul class="check-list">
+              <li>Simple monthly cash-flow clarity without overwhelm</li>
+              <li>Step-by-step emergency buffer planning</li>
+              <li>Values-aligned spending and saving decisions</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="container-narrow" style="margin: 32px auto 0;">
+          <div class="callout" role="note" aria-labelledby="educational-scope-heading">
+            <strong id="educational-scope-heading">Delivery &amp; Educational Scope</strong>
+            <p>When each digital guide launches, waitlist members receive first notice and direct email delivery upon purchase. All Clarity Lab publications are strictly for general education—not medical advice, financial/investment advice, therapy, or legal counsel.</p>
           </div>
         </div>
       </div>
@@ -98,10 +135,11 @@
       <div class="container">
         <div class="waitlist-box">
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Early Access Waitlist</p>
-          <h2 id="product-waitlist-heading">Get notified when this opens.</h2>
-          <p>Join the waitlist and we will email you as soon as the final guide is ready—no pressure, no fake urgency.</p>
+          <h2 id="product-waitlist-heading">Get notified when our first guide opens.</h2>
+          <p>Join the waitlist and we will email you as soon as the first release is ready—no spam, no pressure, and no fake urgency.</p>
 
           <form data-waitlist-form data-redirect="../thank-you/" novalidate>
+            <div class="hp-field" aria-hidden="true"><label>Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
             <input type="hidden" name="utm_source" value="">
             <input type="hidden" name="utm_medium" value="">
             <input type="hidden" name="utm_campaign" value="">
@@ -138,7 +176,7 @@
               </div>
             </fieldset>
 
-            <button class="btn btn-primary" type="submit" style="width: 100%;">Notify Me at Launch</button>
+            <button class="btn btn-primary btn-block" type="submit">Notify Me at Launch</button>
             <div id="prod-status" class="form-status" data-form-status role="alert" aria-live="polite"></div>
             <p class="form-note">Read our <a href="../privacy/">Privacy Policy</a> and <a href="../terms/">Terms</a>.</p>
           </form>
@@ -152,10 +190,13 @@
       <div class="footer-grid">
         <div>
           <a class="footer-brand" href="../">
-            <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="36" height="36" loading="lazy">
+            <picture>
+              <source srcset="../clarity-logo.webp" type="image/webp">
+              <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="36" height="36" loading="lazy">
+            </picture>
             <span>CLARITY LAB</span>
           </a>
-          <p>Clarity Lab digital guides and courses — coming soon.</p>
+          <p>Clarity Lab digital guides and courses — early access waitlist open.</p>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="../">Home</a>
@@ -164,6 +205,7 @@
           <a href="../finance/">Finance Clarity Lab</a>
           <a href="../privacy/">Privacy</a>
           <a href="../terms/">Terms</a>
+          <a href="mailto:theclaritylab01@gmail.com">Contact</a>
         </nav>
       </div>
       <div class="footer-bottom">

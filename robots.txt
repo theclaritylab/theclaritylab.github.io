@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you/
+Disallow: /payment-success/
+
+Sitemap: https://theclaritylab.github.io/sitemap.xml

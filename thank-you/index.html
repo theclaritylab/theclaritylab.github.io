@@ -6,7 +6,8 @@
   <title>You're on the Waitlist | Clarity Lab</title>
   <meta name="description" content="Thank you for joining the Clarity Lab waitlist.">
   <meta name="robots" content="noindex">
-  <link rel="icon" type="image/png" href="../clarity-logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,7 +19,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Clarity Lab home">
-        <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        <picture>
+          <source srcset="../clarity-logo.webp" type="image/webp">
+          <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        </picture>
         <span>CLARITY <em>LAB</em></span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">☰</button>
@@ -41,7 +45,7 @@
 
         <div class="callout">
           <strong>What happens next</strong>
-          <p style="margin-top: 8px; margin-bottom: 0;">We keep emails calm, useful, and infrequent. You will hear from us first when early access opens—and you can unsubscribe with one click at any time.</p>
+          <p>We keep emails calm, useful, and infrequent. You will hear from us first when early access opens—and you can unsubscribe with one click at any time.</p>
         </div>
 
         <div class="btn-group">
@@ -56,11 +60,12 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="padding-top: 0;">
+      <div class="footer-bottom footer-bottom-compact">
         <span>© 2026 Clarity Lab. All rights reserved.</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="../privacy/">Privacy</a>
           <a href="../terms/">Terms</a>
+          <a href="mailto:theclaritylab01@gmail.com">Contact</a>
         </nav>
       </div>
     </div>

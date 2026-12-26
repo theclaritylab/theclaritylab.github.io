@@ -6,7 +6,8 @@
   <title>Payment Received | Clarity Lab</title>
   <meta name="description" content="Thank you for your Clarity Lab purchase. Your access or download link will arrive by email after payment is confirmed.">
   <meta name="robots" content="noindex">
-  <link rel="icon" type="image/png" href="../clarity-logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,7 +19,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Clarity Lab home">
-        <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        <picture>
+          <source srcset="../clarity-logo.webp" type="image/webp">
+          <img class="brand-logo" src="../clarity-logo.png" alt="Clarity Lab logo" width="40" height="40">
+        </picture>
         <span>CLARITY <em>LAB</em></span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">☰</button>
@@ -35,21 +39,17 @@
   <main id="main-content">
     <section class="section">
       <div class="container container-narrow">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Payment Received</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Order Confirmation</p>
         <h1>Thank you. Your access will arrive <em>by email.</em></h1>
         <p class="lede">Once your payment is confirmed, your digital access or download link will be sent directly to the email address you used at checkout.</p>
 
         <div class="callout">
           <strong>What to check</strong>
-          <ul class="check-list" style="margin-bottom: 0;">
+          <ul class="check-list">
             <li>Please allow a few minutes for payment confirmation to complete.</li>
             <li>Check your inbox, Promotions, or Spam folder for an email from Clarity Lab.</li>
             <li><span>If your delivery email does not arrive, contact us at <a href="mailto:theclaritylab01@gmail.com">theclaritylab01@gmail.com</a> with your payment receipt.</span></li>
           </ul>
-        </div>
-
-        <div class="callout callout-placeholder">
-          <strong>Placeholder Note:</strong> Delivery link (<code>https://YOUR_DELIVERY_DOWNLOAD_OR_ACCESS_LINK.example</code>) is sent only after the server-side Bachs webhook verifies the payment event.
         </div>
 
         <div class="btn-group">
@@ -62,11 +62,12 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-bottom" style="padding-top: 0;">
+      <div class="footer-bottom footer-bottom-compact">
         <span>© 2026 Clarity Lab. All rights reserved.</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="../privacy/">Privacy</a>
           <a href="../terms/">Terms</a>
+          <a href="mailto:theclaritylab01@gmail.com">Contact</a>
         </nav>
       </div>
     </div>

@@ -63,6 +63,11 @@ img {
   display: block;
 }
 
+picture {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
 a {
   color: inherit;
 }
@@ -376,6 +381,52 @@ p {
   background: var(--surface);
 }
 
+.btn-block {
+  width: 100%;
+}
+
+/* Social Community Strip */
+.social-strip {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(7, 27, 45, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+.social-label {
+  font-family: 'DM Mono', ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--line-strong);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.social-pill:hover {
+  background: var(--white);
+  border-color: var(--navy);
+  transform: translateY(-1px);
+}
+
 /* Sections */
 .section {
   padding: 64px 0;
@@ -576,13 +627,22 @@ p {
   margin-bottom: 0;
 }
 
-/* Callout / Disclaimer / Placeholder Badges */
+/* Callout / Disclaimer / Status Badges */
 .callout {
   border-radius: var(--radius-md);
   padding: 20px 22px;
   border: 1px solid var(--line);
   background: var(--surface);
   margin: 24px 0;
+}
+
+.callout p:last-child,
+.callout .check-list:last-child {
+  margin-bottom: 0;
+}
+
+.callout strong + p {
+  margin-top: 8px;
 }
 
 .callout-health {
@@ -611,6 +671,31 @@ p {
 
 .callout-placeholder strong {
   color: #78350f;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'DM Mono', ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--teal-tint);
+  color: var(--teal-dark);
+  border: 1px solid rgba(15, 142, 136, 0.25);
+  margin-bottom: 14px;
+}
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .placeholder-badge {
@@ -863,6 +948,10 @@ fieldset.lane-fieldset {
   padding-top: 22px;
   font-size: 13px;
   color: rgba(255, 255, 255, 0.58);
+}
+
+.footer-bottom-compact {
+  padding-top: 0;
 }
 
 /* Desktop & Tablet Breakpoints */
