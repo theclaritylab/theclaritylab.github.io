@@ -84,7 +84,9 @@ img {
 
 picture {
   display: inline-flex;
-  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
 }
 
 a {
@@ -533,14 +535,16 @@ p {
   align-items: center;
   justify-content: center;
   padding: 7px;
+  overflow: hidden;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
   flex-shrink: 0;
 }
 
 .brand-note-emblem {
-  width: 100%;
-  height: 100%;
+  width: 50px;
+  height: 50px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 .footer-brand-mark {
@@ -552,7 +556,13 @@ p {
   align-items: center;
   justify-content: center;
   padding: 4px;
+  overflow: hidden;
   flex-shrink: 0;
+}
+
+.footer-brand-mark .brand-logo {
+  width: 30px;
+  height: 30px;
 }
 
 .brand-note-tag {
