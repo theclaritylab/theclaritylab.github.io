@@ -511,6 +511,7 @@ p {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-width: 0;
   box-shadow: var(--shadow-sm);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
@@ -536,6 +537,10 @@ p {
   display: flex;
   align-items: center;
   gap: 16px;
+}
+
+.lane-card-header > div {
+  min-width: 0;
 }
 
 .lane-logo {
@@ -605,6 +610,10 @@ p {
   flex-wrap: wrap;
   gap: 12px;
   align-items: center;
+}
+
+.lane-card-actions .btn {
+  width: 100%;
 }
 
 /* Story / Lesson Cards */
@@ -1000,12 +1009,12 @@ fieldset.lane-fieldset {
   }
 
   .lane-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
   }
 
   .card-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
   }
 
@@ -1014,7 +1023,7 @@ fieldset.lane-fieldset {
   }
 
   .product-meta-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .waitlist-box {
@@ -1030,6 +1039,27 @@ fieldset.lane-fieldset {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1039px) {
+  .lane-grid {
+    gap: 16px;
+  }
+
+  .lane-card {
+    padding: 24px 18px;
+  }
+
+  .lane-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .lane-card-actions .btn {
+    padding: 12px 12px;
+    font-size: 13.5px;
   }
 }
 
